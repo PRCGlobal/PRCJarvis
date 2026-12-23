@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "extraKnownMarketplaces": {
+    "marketingskills-pinned": {
+      "source": {
+        "source": "settings",
+        "name": "marketingskills-pinned",
+        "plugins": [
+          {
+            "name": "marketing-skills",
+            "source": {
+              "source": "github",
+              "repo": "coreyhaines31/marketingskills",
+              "sha": "52e78c716af775e50b80f72025413872aa0b09b5"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "enabledPlugins": {
+    "marketing-skills@marketingskills-pinned": true
+  }
+}
